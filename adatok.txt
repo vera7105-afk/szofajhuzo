@@ -1,0 +1,258 @@
+1. Főnevek (Fogalmak, cselekvésnevek, anyag-, gyűjtő- és tulajdonnevek)
+1.	méltányosság (elvont fogalom)
+2.	várakozás (cselekvést kifejező)
+3.	alumínium (anyagnév)
+4.	vadvirágcsokor (gyűjtőnév)
+5.	Duna-Tisza köze (földrajzi név)
+6.	állhatatosság (tulajdonság)
+7.	népesség (gyűjtőnév)
+8.	kísérletezés (folyamat)
+9.	Kölcsey Ferenc (személynév)
+10.	oxigén (anyagnév)
+11.	ifjúság (gyűjtőnév)
+12.	következetesség (fogalom)
+13.	Vénusz (csillagászati név)
+14.	pajzsmirigy (testrész)
+15.	kivitelezés (cselekvésnév)
+16.	cement (anyag)
+17.	Magyar Tudományos Akadémia (intézménynév)
+18.	nemzetség (gyűjtőnév)
+19.	felelősségvállalás (összetett fogalom)
+20.	Himalája (hegység)
+21.	eltökéltség (állapot)
+22.	porcelán (anyagnév)
+23.	papság (gyűjtőnév)
+24.	megvalósítás (cselekvésnév)
+25.	Budapest (városnév)
+26.	együttműködés (fogalom)
+27.	kénsav (anyagnév)
+28.	fenyves (gyűjtőnév)
+29.	„Toldi” (műcím)
+30.	szabadságharc (történelmi esemény)
+________________________________________
+2. Igék (Különböző módok, idők és ragozások)
+1.	olvasnátok (feltételes mód, jelen idő, tsz. 2.)
+2.	megírták (kijelentő mód, múlt idő, tárgyas ragozás)
+3.	menjenek (felszólító mód, jelen idő, tsz. 3.)
+4.	játszottál (kijelentő mód, múlt idő, alanyi ragozás)
+5.	főznél (feltételes mód, jelen idő, egyes szám 2.)
+6.	nevettess (műveltető ige, felszólító mód)
+7.	elutazom (kijelentő mód, jelen idő)
+8.	adnánk (feltételes mód, tárgyas ragozás)
+9.	tanuljatok (felszólító mód)
+10.	láthattuk (ható ige, kijelentő mód, múlt)
+11.	kérdeznék (feltételes mód, tsz. 3. vagy esz. 1.)
+12.	vigyétek (felszólító mód, tárgyas)
+13.	gondolkodott (kijelentő mód, múlt)
+14.	hallgatnám (feltételes mód, tárgyas)
+15.	énekeljetek (felszólító mód)
+16.	dolgozunk (kijelentő mód, jelen)
+17.	mehetnék (ható ige, feltételes mód)
+18.	nézzünk (felszólító mód)
+19.	szeretnél (feltételes mód)
+20.	hoztam (kijelentő mód, múlt)
+21.	írjunk (felszólító mód)
+22.	ígérnétek (feltételes mód)
+23.	fuss (felszólító mód)
+24.	látták (kijelentő mód, múlt)
+25.	várnám (feltételes mód, tárgyas)
+26.	vittek (kijelentő mód, múlt)
+27.	nyissátok ki (igekötős, felszólító mód)
+28.	megtudhatnánk (ható, feltételes mód)
+29.	mosolyogsz (kijelentő mód, jelen)
+30.	készültek (kijelentő mód, múlt)
+________________________________________
+3. Melléknevek (Alap-, közép- és felsőfok)
+1.	páratlan
+2.	legkorszerűbb (felsőfok)
+3.	élesebb (középfok)
+4.	megbízhatatlan
+5.	legszorgalmasabb (felsőfok)
+6.	átlátszó
+7.	kesernyés
+8.	legvékonyabb (felsőfok)
+9.	hatékonyabb (középfok)
+10.	érthetetlen
+11.	leghatalmasabb (felsőfok)
+12.	gyorsabb (középfok)
+13.	szabálytalan
+14.	legidősebb (felsőfok)
+15.	frissebb (középfok)
+16.	tapintatos
+17.	legsötétebb (felsőfok)
+18.	pontosabb (középfok)
+19.	példátlan
+20.	legszélesebb (felsőfok)
+21.	lassabb (középfok)
+22.	rendíthetetlen
+23.	legtisztább (felsőfok)
+24.	erősebb (középfok)
+25.	különleges
+26.	leghosszabb (felsőfok)
+27.	melegebb (középfok)
+28.	fenséges
+29.	legmagasabb (felsőfok)
+30.	gazdagabb (középfok)
+________________________________________
+4. Számnevek (Határozott, határozatlan, sorszám- és törtszámnév)
+1.	tizenkettő (határozott tőszámnév)
+2.	néhány (határozatlan)
+3.	háromnegyed (törtszámnév)
+4.	nyolcadik (sorszámnév)
+5.	számos (határozatlan)
+6.	kilencvenkilenc (határozott)
+7.	egyhatod (törtszámnév)
+8.	századik (sorszámnév)
+9.	sok (határozatlan)
+10.	több (határozatlan)
+11.	kevesebb (határozatlan)
+12.	másfél (törtszámnév)
+13.	kevés (határozatlan)
+14.	ezer (határozott)
+15.	tizedik (sorszámnév)
+16.	egyvalamennyi (határozatlan)
+17.	tizenöt (határozott)
+18.	harmadik (sorszámnév)
+19.	rengeteg (határozatlan)
+20.	száz (határozott)
+21.	kilenctized (törtszámnév)
+22.	első (sorszámnév)
+23.	számtalan (határozatlan)
+24.	húsz (határozott)
+25.	ötöd (törtszámnév)
+26.	millió (határozott)
+27.	kevéske (határozatlan)
+28.	hetedik (sorszámnév)
+29.	több (határozatlan
+30.	néhányad (határozatlan törtszámnév)
+________________________________________
+5. Névmások (Személyes, mutató, kérdő, vonatkozó, határozatlan és ragozott alakok)
+1.	tőlem (személyes névmás ragozott alakja)
+2.	hozzám (személyes)
+3.	veletek (személyes)
+4.	senkivel (általános névmás ragozott alakja)
+5.	ez (mutató névmás)
+6.	mi? (kérdő névmás)
+7.	valaki (határozatlan)
+8.	magam (visszaható névmás)
+9.	tiétek (birtokos névmás)
+10.	egymásról (kölcsönös)
+11.	milyen? (kérdő)
+12.	bárki (általános)
+13.	náluk (személyes ragozott)
+14.	érted (személyes ragozott)
+15.	ugyanaz (mutató)
+16.	egymásnak (kölcsönös)
+17.	semmi (általános)
+18.	belőle (személyes ragozott)
+19.	mindenki (általános)
+20.	valamilyen (határozatlan)
+21.	egymás (kölcsönös névmás)
+22.	rólatok (személyes ragozott)
+23.	olyan (mutató)
+24.	mennyi? (kérdő)
+25.	némelyik (határozatlan)
+26.	bennetek (személyes ragozott)
+27.	ugyanaz (mutató, )
+28.	akárki (általános)
+29.	hozzájuk (személyes ragozott)
+30.	magatok (visszaható)
+Ragozott főnévi igenevek szójegyzéke
+1.	látnom (E/1)
+2.	várnod (E/2)
+3.	ülni 
+4.	adnunk (T/1)
+5.	mennetek (T/2)
+6.	tudniuk (T/3)
+7.	innom (E/1 – tőváltozat)
+8.	enned (E/2 – tőváltozat)
+9.	vinnie (E/3 – tőváltozat)
+10.	jönnünk (T/1 – tőváltozat)
+11.	tennetek (T/2 – tőváltozat)
+12.	hinniük (T/3 – tőváltozat)
+13.	kérni 
+14.	felelned (E/2)
+15.	örülni
+16.	főznünk (T/1)
+17.	néznetek (T/2)
+18.	érteniük (T/3)
+19.	aludnom (E/1 – u/v tőváltakozás)
+20.	mosakodnod (E/2 – visszaható)
+21.	feküdnie (E/3 – u/v tőváltakozás)
+22.	öltözni 
+23.	játszik
+24.	dolgozniuk (T/3)
+25.	választanom (E/1)
+26.	segítened (E/2)
+27.	készülnie (E/3)
+28.	tanulni 
+29.	keresnetek (T/2)
+30.	szeretniük (T/3)
+1. Melléknévi igenevek (Folyamatos, befejezett és beálló)
+1.	csillogó (víz )
+2.	megírt (lecke)
+3.	megoldandó (feladat)
+4.	morajló (víz)
+5.	elfelejtett (játék)
+6.	kijavítandó (feladat)
+7.	szunnyadó (világ )
+8.	elhalasztott (lehetőség )
+9.	tanulandó (vers)
+10.	hullámzó (folyó)
+11.	felfedezett (táj)
+12.	megvitatandó (téma)
+13.	lüktető (ér)
+14.	elrejtett (ajándék )
+15.	teljesítendő (feladat)
+16.	szervező (csapat)
+17.	kiszáradt (patak)
+18.	átalakítandó (mondat)
+19.	várakozó (utas)
+20.	összetört (váza)
+21.	megválaszolandó (kérdés)
+22.	kísérletező (tanár )
+23.	meghívott (vendég )
+24.	pótolandó (mondat)
+25.	kanyargó (folyó)
+26.	elsüllyedt (hajó)
+27.	végrehajtandó ( feladat)
+28.	ragyogó (napsütés )
+29.	kiválasztott (lány)
+30.	tisztázandó (kérdés)
+________________________________________
+2. Határozói igenevek (-va, -ve, -ván, -vén)
+1.	sietve
+2.	megérkezvén
+3.	nevetve
+4.	elindulva
+5.	tudva
+6.	befejezvén
+7.	félve
+8.	összezárva
+9.	meglátván
+10.	keresve
+11.	készülve
+12.	megtudván
+13.	kiáltva
+14.	elfáradva
+15.	átnyújtván
+16.	reménykedve
+17.	összegyűlve
+18.	felébredvén
+19.	bízva
+20.	elrejtőzve
+21.	megismerve
+22.	megfontolván
+23.	küzdve
+24.	elmerülve
+25.	megígérvén
+26.	leülve
+27.	kétkedve
+28.	megállapodva
+29.	felismerve
+30.	elvégezvén
+
+Névelő
+1.	a
+2.	az
+

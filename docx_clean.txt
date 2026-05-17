@@ -1,0 +1,251 @@
+﻿1. FĹ‘nevek (Fogalmak, cselekvĂ©snevek, anyag-, gyĹ±jtĹ‘- Ă©s tulajdonnevek)
+mĂ©ltĂˇnyossĂˇg (elvont fogalom)
+vĂˇrakozĂˇs (cselekvĂ©st kifejezĹ‘)
+alumĂ­nium (anyagnĂ©v)
+vadvirĂˇgcsokor (gyĹ±jtĹ‘nĂ©v)
+Duna-Tisza kĂ¶ze (fĂ¶ldrajzi nĂ©v)
+ĂˇllhatatossĂˇg (tulajdonsĂˇg)
+nĂ©pessĂ©g (gyĹ±jtĹ‘nĂ©v)
+kĂ­sĂ©rletezĂ©s (folyamat)
+KĂ¶lcsey Ferenc (szemĂ©lynĂ©v)
+oxigĂ©n (anyagnĂ©v)
+ifjĂşsĂˇg (gyĹ±jtĹ‘nĂ©v)
+kĂ¶vetkezetessĂ©g (fogalom)
+VĂ©nusz (csillagĂˇszati nĂ©v)
+pajzsmirigy (testrĂ©sz)
+kivitelezĂ©s (cselekvĂ©snĂ©v)
+cement (anyag)
+Magyar TudomĂˇnyos AkadĂ©mia (intĂ©zmĂ©nynĂ©v)
+nemzetsĂ©g (gyĹ±jtĹ‘nĂ©v)
+felelĹ‘ssĂ©gvĂˇllalĂˇs (Ă¶sszetett fogalom)
+HimalĂˇja (hegysĂ©g)
+eltĂ¶kĂ©ltsĂ©g (Ăˇllapot)
+porcelĂˇn (anyagnĂ©v)
+papsĂˇg (gyĹ±jtĹ‘nĂ©v)
+megvalĂłsĂ­tĂˇs (cselekvĂ©snĂ©v)
+Budapest (vĂˇrosnĂ©v)
+egyĂĽttmĹ±kĂ¶dĂ©s (fogalom)
+kĂ©nsav (anyagnĂ©v)
+fenyves (gyĹ±jtĹ‘nĂ©v)
+â€žToldiâ€ť (mĹ±cĂ­m)
+szabadsĂˇgharc (tĂ¶rtĂ©nelmi esemĂ©ny)
+2. IgĂ©k (KĂĽlĂ¶nbĂ¶zĹ‘ mĂłdok, idĹ‘k Ă©s ragozĂˇsok)
+olvasnĂˇtok (feltĂ©teles mĂłd, jelen idĹ‘, tsz. 2.)
+megĂ­rtĂˇk (kijelentĹ‘ mĂłd, mĂşlt idĹ‘, tĂˇrgyas ragozĂˇs)
+menjenek (felszĂłlĂ­tĂł mĂłd, jelen idĹ‘, tsz. 3.)
+jĂˇtszottĂˇl (kijelentĹ‘ mĂłd, mĂşlt idĹ‘, alanyi ragozĂˇs)
+fĹ‘znĂ©l (feltĂ©teles mĂłd, jelen idĹ‘, egyes szĂˇm 2.)
+nevettess (mĹ±veltetĹ‘ ige, felszĂłlĂ­tĂł mĂłd)
+elutazom (kijelentĹ‘ mĂłd, jelen idĹ‘)
+adnĂˇnk (feltĂ©teles mĂłd, tĂˇrgyas ragozĂˇs)
+tanuljatok (felszĂłlĂ­tĂł mĂłd)
+lĂˇthattuk (hatĂł ige, kijelentĹ‘ mĂłd, mĂşlt)
+kĂ©rdeznĂ©k (feltĂ©teles mĂłd, tsz. 3. vagy esz. 1.)
+vigyĂ©tek (felszĂłlĂ­tĂł mĂłd, tĂˇrgyas)
+gondolkodott (kijelentĹ‘ mĂłd, mĂşlt)
+hallgatnĂˇm (feltĂ©teles mĂłd, tĂˇrgyas)
+Ă©nekeljetek (felszĂłlĂ­tĂł mĂłd)
+dolgozunk (kijelentĹ‘ mĂłd, jelen)
+mehetnĂ©k (hatĂł ige, feltĂ©teles mĂłd)
+nĂ©zzĂĽnk (felszĂłlĂ­tĂł mĂłd)
+szeretnĂ©l (feltĂ©teles mĂłd)
+hoztam (kijelentĹ‘ mĂłd, mĂşlt)
+Ă­rjunk (felszĂłlĂ­tĂł mĂłd)
+Ă­gĂ©rnĂ©tek (feltĂ©teles mĂłd)
+fuss (felszĂłlĂ­tĂł mĂłd)
+lĂˇttĂˇk (kijelentĹ‘ mĂłd, mĂşlt)
+vĂˇrnĂˇm (feltĂ©teles mĂłd, tĂˇrgyas)
+vittek (kijelentĹ‘ mĂłd, mĂşlt)
+nyissĂˇtok ki (igekĂ¶tĹ‘s, felszĂłlĂ­tĂł mĂłd)
+megtudhatnĂˇnk (hatĂł, feltĂ©teles mĂłd)
+mosolyogsz (kijelentĹ‘ mĂłd, jelen)
+kĂ©szĂĽltek (kijelentĹ‘ mĂłd, mĂşlt)
+3. MellĂ©knevek (Alap-, kĂ¶zĂ©p- Ă©s felsĹ‘fok)
+pĂˇratlan
+legkorszerĹ±bb (felsĹ‘fok)
+Ă©lesebb (kĂ¶zĂ©pfok)
+megbĂ­zhatatlan
+legszorgalmasabb (felsĹ‘fok)
+ĂˇtlĂˇtszĂł
+kesernyĂ©s
+legvĂ©konyabb (felsĹ‘fok)
+hatĂ©konyabb (kĂ¶zĂ©pfok)
+Ă©rthetetlen
+leghatalmasabb (felsĹ‘fok)
+gyorsabb (kĂ¶zĂ©pfok)
+szabĂˇlytalan
+legidĹ‘sebb (felsĹ‘fok)
+frissebb (kĂ¶zĂ©pfok)
+tapintatos
+legsĂ¶tĂ©tebb (felsĹ‘fok)
+pontosabb (kĂ¶zĂ©pfok)
+pĂ©ldĂˇtlan
+legszĂ©lesebb (felsĹ‘fok)
+lassabb (kĂ¶zĂ©pfok)
+rendĂ­thetetlen
+legtisztĂˇbb (felsĹ‘fok)
+erĹ‘sebb (kĂ¶zĂ©pfok)
+kĂĽlĂ¶nleges
+leghosszabb (felsĹ‘fok)
+melegebb (kĂ¶zĂ©pfok)
+fensĂ©ges
+legmagasabb (felsĹ‘fok)
+gazdagabb (kĂ¶zĂ©pfok)
+4. SzĂˇmnevek (HatĂˇrozott, hatĂˇrozatlan, sorszĂˇm- Ă©s tĂ¶rtszĂˇmnĂ©v)
+tizenkettĹ‘ (hatĂˇrozott tĹ‘szĂˇmnĂ©v)
+nĂ©hĂˇny (hatĂˇrozatlan)
+hĂˇromnegyed (tĂ¶rtszĂˇmnĂ©v)
+nyolcadik (sorszĂˇmnĂ©v)
+szĂˇmos (hatĂˇrozatlan)
+kilencvenkilenc (hatĂˇrozott)
+egyhatod (tĂ¶rtszĂˇmnĂ©v)
+szĂˇzadik (sorszĂˇmnĂ©v)
+sok (hatĂˇrozatlan)
+tĂ¶bb (hatĂˇrozatlan)
+kevesebb (hatĂˇrozatlan)
+mĂˇsfĂ©l (tĂ¶rtszĂˇmnĂ©v)
+kevĂ©s (hatĂˇrozatlan)
+ezer (hatĂˇrozott)
+tizedik (sorszĂˇmnĂ©v)
+egyvalamennyi (hatĂˇrozatlan)
+tizenĂ¶t (hatĂˇrozott)
+harmadik (sorszĂˇmnĂ©v)
+rengeteg (hatĂˇrozatlan)
+szĂˇz (hatĂˇrozott)
+kilenctized (tĂ¶rtszĂˇmnĂ©v)
+elsĹ‘ (sorszĂˇmnĂ©v)
+szĂˇmtalan (hatĂˇrozatlan)
+hĂşsz (hatĂˇrozott)
+Ă¶tĂ¶d (tĂ¶rtszĂˇmnĂ©v)
+milliĂł (hatĂˇrozott)
+kevĂ©ske (hatĂˇrozatlan)
+hetedik (sorszĂˇmnĂ©v)
+tĂ¶bb (hatĂˇrozatlan
+nĂ©hĂˇnyad (hatĂˇrozatlan tĂ¶rtszĂˇmnĂ©v)
+5. NĂ©vmĂˇsok (SzemĂ©lyes, mutatĂł, kĂ©rdĹ‘, vonatkozĂł, hatĂˇrozatlan Ă©s ragozott alakok)
+tĹ‘lem (szemĂ©lyes nĂ©vmĂˇs ragozott alakja)
+hozzĂˇm (szemĂ©lyes)
+veletek (szemĂ©lyes)
+senkivel (ĂˇltalĂˇnos nĂ©vmĂˇs ragozott alakja)
+ez (mutatĂł nĂ©vmĂˇs)
+mi? (kĂ©rdĹ‘ nĂ©vmĂˇs)
+valaki (hatĂˇrozatlan)
+magam (visszahatĂł nĂ©vmĂˇs)
+tiĂ©tek (birtokos nĂ©vmĂˇs)
+egymĂˇsrĂłl (kĂ¶lcsĂ¶nĂ¶s)
+milyen? (kĂ©rdĹ‘)
+bĂˇrki (ĂˇltalĂˇnos)
+nĂˇluk (szemĂ©lyes ragozott)
+Ă©rted (szemĂ©lyes ragozott)
+ugyanaz (mutatĂł)
+egymĂˇsnak (kĂ¶lcsĂ¶nĂ¶s)
+semmi (ĂˇltalĂˇnos)
+belĹ‘le (szemĂ©lyes ragozott)
+mindenki (ĂˇltalĂˇnos)
+valamilyen (hatĂˇrozatlan)
+egymĂˇs (kĂ¶lcsĂ¶nĂ¶s nĂ©vmĂˇs)
+rĂłlatok (szemĂ©lyes ragozott)
+olyan (mutatĂł)
+mennyi? (kĂ©rdĹ‘)
+nĂ©melyik (hatĂˇrozatlan)
+bennetek (szemĂ©lyes ragozott)
+ugyanaz (mutatĂł, )
+akĂˇrki (ĂˇltalĂˇnos)
+hozzĂˇjuk (szemĂ©lyes ragozott)
+magatok (visszahatĂł)
+Ragozott fĹ‘nĂ©vi igenevek szĂłjegyzĂ©ke
+lĂˇtnom (E/1)
+vĂˇrnod (E/2)
+ĂĽlni
+adnunk (T/1)
+mennetek (T/2)
+tudniuk (T/3)
+innom (E/1 â€“ tĹ‘vĂˇltozat)
+enned (E/2 â€“ tĹ‘vĂˇltozat)
+vinnie (E/3 â€“ tĹ‘vĂˇltozat)
+jĂ¶nnĂĽnk (T/1 â€“ tĹ‘vĂˇltozat)
+tennetek (T/2 â€“ tĹ‘vĂˇltozat)
+hinniĂĽk (T/3 â€“ tĹ‘vĂˇltozat)
+kĂ©rni
+felelned (E/2)
+Ă¶rĂĽlni
+fĹ‘znĂĽnk (T/1)
+nĂ©znetek (T/2)
+Ă©rteniĂĽk (T/3)
+aludnom (E/1 â€“ u/v tĹ‘vĂˇltakozĂˇs)
+mosakodnod (E/2 â€“ visszahatĂł)
+fekĂĽdnie (E/3 â€“ u/v tĹ‘vĂˇltakozĂˇs)
+Ă¶ltĂ¶zni
+jĂˇtszik
+dolgozniuk (T/3)
+vĂˇlasztanom (E/1)
+segĂ­tened (E/2)
+kĂ©szĂĽlnie (E/3)
+tanulni
+keresnetek (T/2)
+szeretniĂĽk (T/3)
+1. MellĂ©knĂ©vi igenevek (Folyamatos, befejezett Ă©s beĂˇllĂł)
+csillogĂł (vĂ­z )
+megĂ­rt (lecke)
+megoldandĂł (feladat)
+morajlĂł (vĂ­z)
+elfelejtett (jĂˇtĂ©k)
+kijavĂ­tandĂł (feladat)
+szunnyadĂł (vilĂˇg )
+elhalasztott (lehetĹ‘sĂ©g )
+tanulandĂł (vers)
+hullĂˇmzĂł (folyĂł)
+felfedezett (tĂˇj)
+megvitatandĂł (tĂ©ma)
+lĂĽktetĹ‘ (Ă©r)
+elrejtett (ajĂˇndĂ©k )
+teljesĂ­tendĹ‘ (feladat)
+szervezĹ‘ (csapat)
+kiszĂˇradt (patak)
+ĂˇtalakĂ­tandĂł (mondat)
+vĂˇrakozĂł (utas)
+Ă¶sszetĂ¶rt (vĂˇza)
+megvĂˇlaszolandĂł (kĂ©rdĂ©s)
+kĂ­sĂ©rletezĹ‘ (tanĂˇr )
+meghĂ­vott (vendĂ©g )
+pĂłtolandĂł (mondat)
+kanyargĂł (folyĂł)
+elsĂĽllyedt (hajĂł)
+vĂ©grehajtandĂł ( feladat)
+ragyogĂł (napsĂĽtĂ©s )
+kivĂˇlasztott (lĂˇny)
+tisztĂˇzandĂł (kĂ©rdĂ©s)
+2. HatĂˇrozĂłi igenevek (-va, -ve, -vĂˇn, -vĂ©n)
+sietve
+megĂ©rkezvĂ©n
+nevetve
+elindulva
+tudva
+befejezvĂ©n
+fĂ©lve
+Ă¶sszezĂˇrva
+meglĂˇtvĂˇn
+keresve
+kĂ©szĂĽlve
+megtudvĂˇn
+kiĂˇltva
+elfĂˇradva
+ĂˇtnyĂşjtvĂˇn
+remĂ©nykedve
+Ă¶sszegyĹ±lve
+felĂ©bredvĂ©n
+bĂ­zva
+elrejtĹ‘zve
+megismerve
+megfontolvĂˇn
+kĂĽzdve
+elmerĂĽlve
+megĂ­gĂ©rvĂ©n
+leĂĽlve
+kĂ©tkedve
+megĂˇllapodva
+felismerve
+elvĂ©gezvĂ©n
+NĂ©velĹ‘
+a
+az

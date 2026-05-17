@@ -1,0 +1,463 @@
+﻿1. Főnevek (Fogalmak, cselekvésnevek, anyag-, gyűjtő- és tulajdonnevek)
+méltányosság
+ (elvont fogalom)
+várakozás
+ (cselekvést kifejező)
+alumínium
+ (anyagnév)
+vadvirágcsokor
+ (gyűjtőnév)
+Duna-Tisza köze
+ (földrajzi név)
+állhatatosság
+ (tulajdonság)
+népesség
+ (gyűjtőnév)
+kísérletezés
+ (folyamat)
+Kölcsey Ferenc
+ (személynév)
+oxigén
+ (anyagnév)
+ifjúság
+ (gyűjtőnév)
+következetesség
+ (fogalom)
+Vénusz
+ (csillagászati név)
+pajzsmirigy
+ (testrész)
+kivitelezés
+ (cselekvésnév)
+cement
+ (anyag)
+Magyar Tudományos Akadémia
+ (intézménynév)
+nemzetség
+ (gyűjtőnév)
+felelősségvállalás
+ (összetett fogalom)
+Himalája
+ (hegység)
+eltökéltség
+ (állapot)
+porcelán
+ (anyagnév)
+papság
+ (gyűjtőnév)
+megvalósítás
+ (cselekvésnév)
+Budapest
+ (városnév)
+együttműködés
+ (fogalom)
+kénsav
+ (anyagnév)
+fenyves
+ (gyűjtőnév)
+„Toldi”
+ (műcím)
+szabadságharc
+ (történelmi esemény)
+2. Igék (Különböző módok, idők és ragozások)
+olvasnátok
+ (feltételes mód, jelen idő, tsz. 2.)
+megírták
+ (kijelentő mód, múlt idő, tárgyas ragozás)
+menjenek
+ (felszólító mód, jelen idő, tsz. 3.)
+játszottál
+ (kijelentő mód, múlt idő, alanyi ragozás)
+főznél
+ (feltételes mód, jelen idő, egyes szám 2.)
+nevettess
+ (műveltető ige, felszólító mód)
+elutazom
+ (kijelentő mód, jelen idő)
+adnánk
+ (feltételes mód, tárgyas ragozás)
+tanuljatok
+ (felszólító mód)
+láthattuk
+ (ható ige, kijelentő mód, múlt)
+kérdeznék
+ (feltételes mód, tsz. 3. vagy esz. 1.)
+vigyétek
+ (felszólító mód, tárgyas)
+gondolkodott
+ (kijelentő mód, múlt)
+hallgatnám
+ (feltételes mód, tárgyas)
+énekeljetek
+ (felszólító mód)
+dolgozunk
+ (kijelentő mód, jelen)
+mehetnék
+ (ható ige, feltételes mód)
+nézzünk
+ (felszólító mód)
+szeretnél
+ (feltételes mód)
+hoztam
+ (kijelentő mód, múlt)
+írjunk
+ (felszólító mód)
+ígérnétek
+ (feltételes mód)
+fuss
+ (felszólító mód)
+látták
+ (kijelentő mód, múlt)
+várnám
+ (feltételes mód, tárgyas)
+vittek
+ (kijelentő mód, múlt)
+nyissátok ki
+ (igekötős, felszólító mód)
+megtudhatnánk
+ (ható, feltételes mód)
+mosolyogsz
+ (kijelentő mód, jelen)
+készültek
+ (kijelentő mód, múlt)
+3. Melléknevek (Alap-, közép- és felsőfok)
+páratlan
+legkorszerűbb
+ (felsőfok)
+élesebb
+ (középfok)
+megbízhatatlan
+legszorgalmasabb
+ (felsőfok)
+átlátszó
+kesernyés
+legvékonyabb
+ (felsőfok)
+hatékonyabb
+ (középfok)
+érthetetlen
+leghatalmasabb
+ (felsőfok)
+gyorsabb
+ (középfok)
+szabálytalan
+legidősebb
+ (felsőfok)
+frissebb
+ (középfok)
+tapintatos
+legsötétebb
+ (felsőfok)
+pontosabb
+ (középfok)
+példátlan
+legszélesebb
+ (felsőfok)
+lassabb
+ (középfok)
+rendíthetetlen
+legtisztább
+ (felsőfok)
+erősebb
+ (középfok)
+különleges
+leghosszabb
+ (felsőfok)
+melegebb
+ (középfok)
+fenséges
+legmagasabb
+ (felsőfok)
+gazdagabb
+ (középfok)
+4. Számnevek (Határozott, határozatlan, sorszám- és törtszámnév)
+tizenkettő
+ (határozott tőszámnév)
+néhány
+ (határozatlan)
+háromnegyed
+ (törtszámnév)
+nyolcadik
+ (sorszámnév)
+számos
+ (határozatlan)
+kilencvenkilenc
+ (határozott)
+egyhatod
+ (törtszámnév)
+századik
+ (sorszámnév)
+sok
+ (határozatlan)
+több
+ (határozatlan)
+kevesebb
+ (határozatlan
+)
+másfél
+ (törtszámnév)
+kevés
+ (határozatlan)
+ezer
+ (határozott)
+tizedik
+ (sorszámnév)
+egyvalamennyi
+ (határozatlan)
+tizenöt
+ (határozott)
+harmadik
+ (sorszámnév)
+rengeteg
+ (határozatlan)
+száz
+ (határozott)
+kilenctized
+ (törtszámnév)
+első
+ (sorszámnév)
+számtalan
+ (határozatlan)
+húsz
+ (határozott)
+ötöd
+ (törtszámnév)
+millió
+ (határozott)
+kevéske
+ (határozatlan)
+hetedik
+ (sorszámnév)
+több
+ (határozatlan
+néhányad
+ (határozatlan törtszámnév)
+5. Névmások (Személyes, mutató, kérdő, vonatkozó, határozatlan és ragozott alakok)
+tőlem
+ (személyes névmás ragozott alakja)
+hozzám
+ (személyes)
+veletek
+ (személyes)
+senkivel
+ (általános névmás ragozott alakja)
+ez
+ (mutató névmás)
+mi?
+ (kérdő névmás)
+valaki
+ (határozatlan)
+magam
+ (visszaható névmás)
+tiétek
+ (birtokos névmás)
+egymásról
+ (kölcsönös
+)
+milyen?
+ (kérdő)
+bárki
+ (általános)
+náluk
+ (személyes ragozott)
+érted
+ (személyes ragozott)
+ugyanaz
+ (mutató)
+egymásnak
+ (kölcsönös
+)
+semmi
+ (általános)
+belőle
+ (személyes ragozott)
+mindenki
+ (általános)
+valamilyen
+ (határozatlan)
+egymás
+ (kölcsönös névmás)
+rólatok
+ (személyes ragozott)
+olyan
+ (mutató)
+mennyi?
+ (kérdő)
+némelyik
+ (határozatlan)
+bennetek
+ (személyes ragozott)
+ugyanaz
+ (mutató
+, 
+)
+akárki
+ (általános)
+hozzájuk
+ (személyes ragozott)
+magatok
+ (visszaható)
+Ragozott főnévi igenevek szójegyzéke
+látnom
+ (E/1)
+várnod
+ (E/2)
+ülni
+ 
+adnunk
+ (T/1)
+mennetek
+ (T/2)
+tudniuk
+ (T/3)
+innom
+ (E/1 – tőváltozat)
+enned
+ (E/2 – tőváltozat)
+vinnie
+ (E/3 – tőváltozat)
+jönnünk
+ (T/1 – tőváltozat)
+tennetek
+ (T/2 – tőváltozat)
+hinniük
+ (T/3 – tőváltozat)
+kérni
+ 
+felelned
+ (E/2)
+örülni
+főznünk
+ (T/1)
+néznetek
+ (T/2)
+érteniük
+ (T/3)
+aludnom
+ (E/1 – u/v tőváltakozás)
+mosakodnod
+ (E/2 – visszaható)
+feküdnie
+ (E/3 – u/v tőváltakozás)
+öltözni
+ 
+játszik
+dolgozniuk
+ (T/3)
+választanom
+ (E/1)
+segítened
+ (E/2)
+készülnie
+ (E/3)
+tanulni
+ 
+keresnetek
+ (T/2)
+szeretniük
+ (T/3)
+1. Melléknévi igenevek (Folyamatos, befejezett és beálló)
+csillogó
+ 
+(
+víz )
+megírt
+ (
+lecke)
+megoldandó
+ (feladat)
+morajló
+ (víz)
+elfelejtett
+ (játék)
+kijavítandó
+ (feladat)
+szunnyadó
+ (
+világ )
+elhalasztott
+ (
+lehetőség )
+tanulandó
+ (vers)
+hullámzó
+ (folyó)
+felfedezett
+ (táj)
+megvitatandó
+ (téma)
+lüktető
+ (ér)
+elrejtett
+ (
+ajándék )
+teljesítendő
+ (feladat)
+szervező
+ (csapat)
+kiszáradt
+ (patak)
+átalakítandó
+ (mondat)
+várakozó
+ (utas)
+összetört
+ (váza)
+megválaszolandó
+ (kérdés)
+kísérletező
+ (
+tanár )
+meghívott
+ (
+vendég )
+pótolandó
+ (mondat)
+kanyargó
+ (folyó)
+elsüllyedt
+ (hajó)
+végrehajtandó 
+( feladat
+)
+ragyogó
+ (
+napsütés )
+kiválasztott
+ (lány)
+tisztázandó
+ (kérdés)
+2. Határozói igenevek (-va, -ve, -ván, -vén)
+sietve
+megérkezvén
+nevetve
+elindulva
+tudva
+befejezvén
+félve
+összezárva
+meglátván
+keresve
+készülve
+megtudván
+kiáltva
+elfáradva
+átnyújtván
+reménykedve
+összegyűlve
+felébredvén
+bízva
+elrejtőzve
+megismerve
+megfontolván
+küzdve
+elmerülve
+megígérvén
+leülve
+kétkedve
+megállapodva
+felismerve
+elvégezvén
+Névelő
+a
+az
